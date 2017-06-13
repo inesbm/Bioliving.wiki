@@ -5,3 +5,10 @@
 
 ***
 
+**MAPAS**
+* https://developers.google.com/maps/documentation/javascript/adding-a-google-map
+
+***
+
+**lembrar-me**
+* http://jsfiddle.net/38eu9/1/
