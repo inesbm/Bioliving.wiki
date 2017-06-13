@@ -10,5 +10,10 @@
 
 ***
 
-**lembrar-me**
+**Ler mais...**
 * http://jsfiddle.net/38eu9/1/
+
+***
+
+**lembrar-me**
+* https://www.w3schools.com/php/func_http_setcookie.asp
