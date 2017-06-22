@@ -33,3 +33,4 @@
 * https://webdesign.tutsplus.com/pt/tutorials/how-to-integrate-no-captcha-recaptcha-in-your-website--cms-23024
 * https://github.com/google/recaptcha/tree/1.0.0/php
 * https://pt.stackoverflow.com/questions/59952/como-implementar-recaptcha-do-google-no-meu-site/60071
+* https://www.youtube.com/watch?v=ScanS3spdFg
